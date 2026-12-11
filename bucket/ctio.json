@@ -1,10 +1,10 @@
 {
-    "version": "0.9.4",
+    "version": "0.9.6",
     "description": "Composable CLI for the Conversion Tools API",
     "homepage": "https://github.com/conversiontools/ctio",
     "license": "MIT",
-    "url": "https://github.com/conversiontools/ctio/releases/download/v0.9.4/ctio-windows-x64.exe#/ctio.exe",
-    "hash": "2d873514f152bfd7bfa809a1bbf126b43934265edf7d5aa4fe834503e9ec0db2",
+    "url": "https://github.com/conversiontools/ctio/releases/download/v0.9.6/ctio-windows-x64.exe#/ctio.exe",
+    "hash": "8b75093c322b89ae386dea3b3fa90153044ae8380795b257fe50a800ad16fed6",
     "bin": "ctio.exe",
     "checkver": "github",
     "autoupdate": {
